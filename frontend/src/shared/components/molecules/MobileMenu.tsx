@@ -5,13 +5,15 @@ import { ROUTES } from "@/config/routes";
 import { LinkButton } from "@/shared/components/atoms/LinkButton";
 import { NavLink } from "./NavLink";
 import { navItem } from "@/config/navigation";
-import { CloseIcon, MenuIcon } from "../atoms/Icons";
+import { Icon } from "../atoms/Icons";
+import { Badge } from "../atoms/Badge";
 
 type MobileMenuProps = {
   items: navItem[];
+  cartCount?: number;
 };
 
-export function MobileMenu({ items }: MobileMenuProps) {
+export function MobileMenu({ items, cartCount = 0 }: MobileMenuProps) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
 
@@ -38,7 +40,11 @@ export function MobileMenu({ items }: MobileMenuProps) {
         onClick={() => setOpen((v) => !v)}
         className="inline-flex h-9 w-9 items-center justify-center rounded-full text-ink hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
       >
-        {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
+        {open ? (
+          <Icon name="close" className="h-5 w-5" />
+        ) : (
+          <Icon name="menu" className="h-5 w-5" />
+        )}
       </button>
 
       {open && (
@@ -55,20 +61,32 @@ export function MobileMenu({ items }: MobileMenuProps) {
                 key={item.href}
                 href={item.href}
                 onClick={close}
-                className="border-b border-line py-3.5 text-base"
+                className="py-3.5 text-base"
               >
                 {item.label}
               </NavLink>
             ))}
 
-            <LinkButton
-              href={ROUTES.login}
-              variant="secondary"
-              onClick={close}
-              className="my-4 w-full"
-            >
-              Sign in
-            </LinkButton>
+            <div className={"flex-col"}>
+              <LinkButton
+                href={ROUTES.login}
+                variant="secondary"
+                onClick={close}
+                className="w-full"
+              >
+                Sign in
+              </LinkButton>
+
+              <LinkButton
+                href={ROUTES.cart}
+                variant="primary"
+                onClick={close}
+                className="my-4 w-full"
+              >
+                Bag
+                <Badge count={cartCount} />
+              </LinkButton>
+            </div>
           </nav>
         </div>
       )}

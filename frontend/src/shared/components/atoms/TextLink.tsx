@@ -11,7 +11,7 @@ export function TextLink({ active = false, className, ...props }: TextLinkProps)
     <Link
       aria-current={active ? "page" : undefined}
       className={cn(
-        "text-[15px] font-medium text-ink transition-colors hover:text-brand",
+        "text-[17px] font-small text-ink transition-colors hover:text-brand",
         active && "text-brand",
         className
       )}

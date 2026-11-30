@@ -8,7 +8,7 @@ export function Logo({ className }: { className?: string }) {
     <Link
       href={ROUTES.home}
       aria-label={`${siteConfig.name} – home`}
-      className={cn("font-logo text-[28px] leading-none text-muted", className)}
+      className={cn("font-logo text-[28px] leading-none text-brand", className)}
     >
       {siteConfig.name}
     </Link>

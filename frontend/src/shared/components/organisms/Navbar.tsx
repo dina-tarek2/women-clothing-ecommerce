@@ -11,8 +11,8 @@ type NavbarProps = {
 
 export function Navbar({ cartCount = 0 }: NavbarProps) {
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white">
-      <Container className="grid h-16 grid-cols-[1fr_auto_1fr] items-center md:h-[72px]">
+    <header className="sticky top-0 z-40 bg-white">
+      <Container className="grid h-16  grid-cols-[1fr_auto] md:grid-cols-[1fr_auto_1fr] items-center md:h-[72px]">
         <div className="justify-self-start">
           <Logo />
         </div>
@@ -30,7 +30,7 @@ export function Navbar({ cartCount = 0 }: NavbarProps) {
 
         <div className="flex items-center justify-end gap-2 md:gap-3">
           <NavActions cartCount={cartCount} />
-          <MobileMenu items={mainNav} />
+          <MobileMenu items={mainNav} cartCount={cartCount} />
         </div>
       </Container>
     </header>

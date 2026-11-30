@@ -10,12 +10,11 @@ type NavActionsProps = {
 
 export function NavActions({ cartCount = 0, className }: NavActionsProps) {
   return (
-    <div className={cn("flex items-center gap-3", className)}>
+    <div className={cn("flex items-center gap-3 hidden md:inline-flex", className)}>
       <LinkButton
         href={ROUTES.login}
         variant="secondary"
         size="md"
-        className="hidden md:inline-flex"
       >
         Sign in
       </LinkButton>
