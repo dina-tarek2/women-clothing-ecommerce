@@ -1,6 +1,7 @@
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronRight } from "lucide-react";
 
 export const icons = {
   menu: Menu,
   close: X,
+  chevronRight: ChevronRight,
 };
