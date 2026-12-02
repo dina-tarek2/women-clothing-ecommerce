@@ -1,3 +1,5 @@
+import type { IconName } from "@/shared/components/atoms/Icon";
+
 //Hero Section
 export type HeroSectionProps = {
   tag: string;
@@ -11,5 +13,19 @@ export type HeroSectionProps = {
     label: string;
     href: string;
   };
-  image: {src: string; alt: string};
+  image: { src: string; alt: string };
+};
+
+export type PromiseFeature = {
+  icon: IconName;
+  text: string;
+};
+
+export type PromiseContent = {
+  tag: string;
+  title: string;
+  description: string;
+  features: PromiseFeature[];
+  cta: { label: string; href: string };
+  image: { src: string; alt: string };
 };
