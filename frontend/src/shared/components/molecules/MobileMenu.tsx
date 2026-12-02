@@ -5,7 +5,7 @@ import { ROUTES } from "@/config/routes";
 import { LinkButton } from "@/shared/components/atoms/LinkButton";
 import { NavLink } from "./NavLink";
 import { navItem } from "@/config/navigation";
-import { Icon } from "../atoms/Icons";
+import { Icon } from "../atoms/Icon";
 import { Badge } from "../atoms/Badge";
 
 type MobileMenuProps = {
@@ -31,7 +31,7 @@ export function MobileMenu({ items, cartCount = 0 }: MobileMenuProps) {
   const close = () => setOpen(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         type="button"
         aria-expanded={open}

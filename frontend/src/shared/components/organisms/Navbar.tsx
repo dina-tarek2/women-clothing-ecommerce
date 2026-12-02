@@ -12,14 +12,14 @@ type NavbarProps = {
 export function Navbar({ cartCount = 0 }: NavbarProps) {
   return (
     <header className="sticky top-0 z-40 bg-white">
-      <Container className="grid h-16  grid-cols-[1fr_auto] md:grid-cols-[1fr_auto_1fr] items-center md:h-[72px]">
+      <Container className="grid h-16  grid-cols-[1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center lg:h-[72px]">
         <div className="justify-self-start">
           <Logo />
         </div>
 
         <nav
           aria-label="Main navigation"
-          className="hidden items-center gap-7 md:flex"
+          className="hidden items-center gap-7 lg:flex"
         >
           {mainNav.map((item) => (
             <NavLink key={item.href} href={item.href}>
@@ -28,7 +28,7 @@ export function Navbar({ cartCount = 0 }: NavbarProps) {
           ))}
         </nav>
 
-        <div className="flex items-center justify-end gap-2 md:gap-3">
+        <div className="flex items-center justify-end gap-2 lg:gap-3">
           <NavActions cartCount={cartCount} />
           <MobileMenu items={mainNav} cartCount={cartCount} />
         </div>
