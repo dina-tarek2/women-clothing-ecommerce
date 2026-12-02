@@ -1,6 +1,6 @@
 import { icons } from "@/assets/icons/icons";
 
-type IconName = keyof typeof icons;
+export type IconName = keyof typeof icons;
 
 type IconProps = {
   name: IconName;
