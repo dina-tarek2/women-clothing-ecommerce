@@ -7,6 +7,7 @@
   --color-neutral-200: color-mix(in srgb, var(--color-neutral) 15%, white);
   --color-neutral-700: color-mix(in srgb, var(--color-neutral) 80%, white);
   --color-rose: #a85d6b;
+  --color-rose-50: color-mix(in srgb, var(--color-rose) 6%, white);
   --color-sand: #c2a183;
   --color-sage: #8f9e8a;
 
