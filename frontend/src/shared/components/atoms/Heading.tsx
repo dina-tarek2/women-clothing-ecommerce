@@ -5,7 +5,7 @@ type HeadingLevel = "h1" | "h2" | "h3";
 type HeadingSize = "hero" | "section" | "card";
 
 const sizeClasses: Record<HeadingSize, string> = {
-  hero: "text-[36px] leading-[1.1] md:text-[48px] lg:text-[60px]",
+  hero: "text-[36px] leading-[1.1] md:text-[48px] lg:text-[54px]",
   section: "text-[30px] leading-tight md:text-[40px]",
   card: "text-xl leading-snug md:text-2xl",
 };

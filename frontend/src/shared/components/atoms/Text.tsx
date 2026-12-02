@@ -6,9 +6,9 @@ type TextSize = "sm" | "md" | "lg";
 type TextTone = "default" | "secondary" | "muted";
 
 const sizeClasses: Record<TextSize, string> = {
-  sm: "text-[13px] leading-relaxed",
-  md: "text-[15px] leading-relaxed",
-  lg: "text-[17px] leading-relaxed md:text-lg",
+  sm: "text-[13px] ",
+  md: "text-[15px] ",
+  lg: "text-[17px]  lg:text-lg",
 };
 
 const toneClasses: Record<TextTone, string> = {
@@ -32,6 +32,7 @@ export function Text({
     <p
       className={cn(
         "font-sans",
+        "font-medium",
         sizeClasses[size],
         toneClasses[tone],
         className,

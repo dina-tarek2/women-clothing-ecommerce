@@ -5,9 +5,9 @@ type TagVariant = "outline" | "accent";
 
 const variantClasses: Record<TagVariant, string> = {
   outline:
-    "border border-line-strong bg-white px-3 py-1.5 text-[13px] font-medium text-ink-secondary",
+    "border border-line-strong bg-white px-3 py-1.5 text-[14px] font-medium text-ink-secondary",
   accent:
-    "bg-rose/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand",
+    "bg-rose/10 px-3 py-1 text-[12px] font-semibold uppercase tracking-wider text-brand",
 };
 
 export type TagProps = ComponentProps<"span"> & {
