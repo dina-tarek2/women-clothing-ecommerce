@@ -3,7 +3,7 @@ import { Container } from "@/shared/components/atoms/Container";
 import {
   HeroContentBlock,
   type HeroContentBlockProps,
-} from "@/shared/components/molecules/HeroContentBlock";
+} from "@/shared/components/molecules/HeroContent";
 import { cn } from "@/lib/utils";
 
 export type HeroImage = {

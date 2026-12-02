@@ -3,7 +3,7 @@ import { LinkButton } from "@/shared/components/atoms/LinkButton";
 import { Tag } from "@/shared/components/atoms/Tag";
 import { Text } from "@/shared/components/atoms/Text";
 import { cn } from "@/lib/utils";
-import { Icon } from "../atoms/Icons";
+import { Icon } from "../atoms/Icon";
 
 export type HeroContentBlockProps = {
   tag: string;
@@ -37,7 +37,7 @@ export function HeroContentBlock({
         {title}
       </Heading>
 
-      <Text size="lg" tone="secondary" className="max-w-md">
+      <Text tone="secondary" size="lg" className="max-w-md">
         {description}
       </Text>
 
