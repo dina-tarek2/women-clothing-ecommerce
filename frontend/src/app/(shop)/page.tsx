@@ -1,11 +1,21 @@
-import { getHeroContent } from "@/features/home/services/home.service";
+import {
+  getHeroContent,
+  getPromiseContent,
+} from "@/features/home/services/home.service";
 import { HeroSection } from "@/shared/components/organisms/HeroSection";
+import { PromiseSection } from "@/shared/components/organisms/PromiseSection";
 
 const Homepage = async () => {
-  const heroData = await getHeroContent();
+  const [heroData, promiseData] = await Promise.all([
+    getHeroContent(),
+    getPromiseContent(),
+  ]);
 
   return (
-    <HeroSection {...heroData}/>
+    <>
+      <HeroSection {...heroData} />
+      <PromiseSection {...promiseData} />
+    </>
   );
 };
 
