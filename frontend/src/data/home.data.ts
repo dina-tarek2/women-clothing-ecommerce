@@ -1,5 +1,5 @@
 import { ROUTES } from "@/config/routes";
-import type { HeroSectionProps, PromiseContent } from "@/features/home/types/home.types";
+import type { HeroSectionProps, PromiseSectionProps, WhyShopSectionProps } from "@/features/home/types/home.types";
 
 export const heroContent: HeroSectionProps = {
   tag: "Mid-season sale — 20% off selected styles",
@@ -15,7 +15,7 @@ export const heroContent: HeroSectionProps = {
 };
 
 
-export const promiseContent: PromiseContent = {
+export const promiseContent: PromiseSectionProps = {
   tag: "The Eshraqa Promise",
   title: "Cut to cover, made to be trusted",
   description:
@@ -43,4 +43,38 @@ export const promiseContent: PromiseContent = {
     src: "/images/promise.jpg",
     alt: "Close-up of a hand holding the hem of a beige abaya",
   },
+};
+
+
+export const whyShopContent: WhyShopSectionProps = {
+  tag: "Why shop with us",
+  title: "Ordering from Eshraqa is simple",
+  description:
+    "Clear delivery times, easy returns, the payment methods you already use, and a real person to ask about sizing.",
+  features: [
+    {
+      icon: "truck",
+      title: "2–4 day delivery",
+      description:
+        "Dispatched from Cairo within 24 hours. Free delivery on orders over EGP 1,500.",
+    },
+    {
+      icon: "returns",
+      title: "14-day returns",
+      description:
+        "If a piece doesn't fit the way you hoped, send it back within 14 days for a refund or an exchange.",
+    },
+    {
+      icon: "creditCard",
+      title: "Pay your way",
+      description:
+        "Card, wallet, instalments with ValU, or cash on delivery — whichever you already use.",
+    },
+    {
+      icon: "headset",
+      title: "Real help with sizing",
+      description:
+        "Message us on WhatsApp with your usual measurements and we'll tell you which size to take.",
+    },
+  ],
 };
