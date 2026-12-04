@@ -6,6 +6,10 @@ import {
   MoveDiagonal,
   Ruler,
   Shirt,
+  CreditCard,
+  Headset,
+  Truck,
+  Undo2,
 } from "lucide-react";
 
 export const icons = {
@@ -16,4 +20,8 @@ export const icons = {
   moveDiagonal: MoveDiagonal,
   shirt: Shirt,
   ruler: Ruler,
+  truck: Truck,
+  returns: Undo2,
+  creditCard: CreditCard,
+  headset: Headset,
 };
