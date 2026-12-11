@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 // for texts
 const plex = IBM_Plex_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-plex",
 });
 
